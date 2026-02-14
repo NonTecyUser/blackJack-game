@@ -1,0 +1,58 @@
+ body {
+    background-color: goldenrod;
+    background-image:url("cardImage.jpeg");
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-attachment:fixed;
+
+ }
+ .box {
+  
+    display:cover;
+    display :flex;
+    align-items:center;
+    justify-content:center;
+
+ }
+
+ h1{ display:flex;
+     
+     justify-content:center;
+     /* margin-left:10%; */
+     align-items:center;
+     /* width:fit-content; */
+    
+     padding:none;
+     width:fit-content;
+    margin:auto
+ }
+ p {
+    
+        display :flex;
+        align-items:center;
+        justify-content:center;
+       font-size :1.25rem;
+       font-weight:bold;
+    width:fit-content;
+    background-color:goldenrod; 
+    margin:auto;
+    margin-top:2rem
+ }
+
+ button {
+    border-radius:6px;
+    font-size:2rem;
+     display :flex;
+    align-items:center;
+    justify-content:center;
+    background-color:green;
+    margin:auto;
+    margin-top:1rem;
+    
+ }
+
+ button .onMouseHover{
+  border:2px;
+  
+ }
+ 

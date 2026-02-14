@@ -1,0 +1,33 @@
+<!DOCTYPE HTML>
+
+
+<html lang = "en">
+   <head>
+ 
+
+    <meta charset = "utf-8">
+    <meta name = "viewport" content = "width=device-width, initial-scale=1.0"> 
+
+    <title> BlackJack Game </title>
+   </head>
+
+
+  <body> <div id = "box"> 
+   <!-- <img src ="cardImage.jpeg" id = "image"></img> -->
+      
+      <h1 id ="intro"> Welcome to BlackJack Gamer</h1>
+      <a href="#" onClick="alert('!!Rules 1,you can draw card unless your sum become exact 21.                Rule 2: if you sum exceed 21 you lose  then restart the game.               Rule3: Acce treated as 11 and Jack,Queen and king carry 10 points each'); return false"> click to know the rule</a>
+      <p id ="message-el">Message</p>
+      <p id = "cards-el">Cards : </p>
+      <p id = "sum-el">Sum : </p>
+      
+      <button onClick="start()" id = "start-btn">Start Game</button> <br>
+      <button onClick = "newCard()"  id = "new-card"> New Card </button>
+      
+      <p id="player-el"> players detail</p>
+      
+      <link rel = "stylesheet" href = "style.css">
+      <script src="script.js"></script>
+       </body>
+    </div>
+       </html>
